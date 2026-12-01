@@ -332,7 +332,7 @@
         <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-gray-100 gap-3">
                 <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Modul Khusus Siswa</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Modul Khusus Peserta Didik SMA/SMK Kelas X–XII</span>
                     <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">DIGISELF: Literasi Digital & Regulasi Diri</h3>
                     <p class="text-xs text-gray-500 mt-0.5">Media Digital Bimbingan dan Konseling berbasis edukasi, refleksi diri, dan pembentukan kebiasaan positif</p>
                 </div>
@@ -361,7 +361,7 @@
                             02
                         </div>
                         <h4 class="font-bold text-xs text-gray-900 group-hover:text-purple-800">Literasi Digital</h4>
-                        <p class="text-[11px] text-gray-500 mt-1 leading-snug">4 dimensi materi: evaluasi info, etika, keamanan & privasi.</p>
+                        <p class="text-[11px] text-gray-500 mt-1 leading-snug">5 dimensi: cek fakta, privasi &amp; jejak digital, etika, cyberbullying, &amp; belajar.</p>
                     </div>
                     <span class="text-[10px] font-bold text-purple-700 mt-3 block">Materi & Kuis &rarr;</span>
                 </a>

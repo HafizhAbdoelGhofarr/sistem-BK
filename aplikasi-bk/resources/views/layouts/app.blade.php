@@ -186,7 +186,7 @@
                             <div class="md:col-span-2 space-y-3">
                                 <x-application-logo />
                                 <p class="text-xs text-gray-500 leading-relaxed max-w-md mt-2">
-                                    DIGISELF: Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Diri Siswa. Mendukung pembelajaran mandiri, refleksi diri, dan pendampingan konseling profesional.
+                                    DIGISELF: Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Peserta Didik SMA/SMK Kelas X–XII. Mendukung pembelajaran mandiri, refleksi diri, dan pendampingan konseling sekolah.
                                 </p>
                             </div>
 

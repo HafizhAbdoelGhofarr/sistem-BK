@@ -59,16 +59,19 @@ new #[Layout('layouts.app')] class extends Component
     <x-digiself-header 
         active="refleksi" 
         title="Refleksi Kebiasaan Digital" 
-        description="Membantu siswa meninjau tujuan, frekuensi, situasi pemicu, dan potensi distraksi penggunaan teknologi." 
+        description="Membantu peserta didik SMA/SMK mengenali durasi, tujuan, situasi pemicu, dan dampak penggunaan gawai terhadap belajar & istirahat." 
     />
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <!-- Kolom Kiri: Form Refleksi Interaktif -->
         <div class="lg:col-span-2 bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
-            <div class="border-b border-gray-100 pb-4">
+            <div class="border-b border-gray-100 pb-4 space-y-2">
                 <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Instrumen Refleksi Diri</span>
-                <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">Kenali Pola Hubungan Anda dengan Gawai</h3>
-                <p class="text-xs text-gray-500 mt-1">Jawablah dengan jujur sesuai apa yang Anda alami sehari-hari tanpa perlu merasa dihakimi.</p>
+                <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">Kenali Pola Kebiasaan Gawai Anda</h3>
+                <p class="text-xs text-gray-500">Jawablah secara santai dan jujur tanpa merasa dinilai. Catatan ini hanya untuk refleksi pribadi, bukan alat diagnosis atau peringkat psikologis.</p>
+                <div class="p-3 rounded-2xl bg-purple-50/70 border border-purple-100 text-[11px] text-purple-900">
+                    <strong>Prinsip Privasi:</strong> Jangan menuliskan data sensitif (kata sandi, alamat rumah, atau nomor identitas). Anda berhak melewati kolom yang bertanda opsional.
+                </div>
             </div>
 
             <form wire:submit.prevent="simpanRefleksi" class="space-y-5">
@@ -95,11 +98,11 @@ new #[Layout('layouts.app')] class extends Component
                     </label>
                     <select wire:model="tujuan_penggunaan" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                         <option value="">-- Pilih Tujuan Terbanyak --</option>
-                        <option value="Tugas Sekolah & Materi Pembelajaran">Tugas Sekolah & Materi Pembelajaran</option>
-                        <option value="Media Sosial (TikTok, Instagram, X/Twitter)">Media Sosial (TikTok, Instagram, X/Twitter)</option>
-                        <option value="Streaming Video & Film (YouTube, Netflix)">Streaming Video & Film (YouTube, Netflix)</option>
-                        <option value="Bermain Game Daring (Mobile Legends, Valorant, dll)">Bermain Game Daring (Mobile Legends, Valorant, dll)</option>
-                        <option value="Chatting & Komunikasi Tanpa Arah">Chatting & Komunikasi Tanpa Arah</option>
+                        <option value="Tugas Sekolah, Praktik Kejuruan & Belajar">Tugas Sekolah, Praktik Kejuruan & Belajar</option>
+                        <option value="Video Pendek & Media Sosial (TikTok, Instagram Reels, Shorts)">Video Pendek & Media Sosial (TikTok, Instagram Reels, Shorts)</option>
+                        <option value="Streaming Video & Film (YouTube, Anime, dll)">Streaming Video & Film (YouTube, Anime, dll)</option>
+                        <option value="Bermain Gim Daring (Mobile Legends, Free Fire, Valorant, dll)">Bermain Gim Daring (Mobile Legends, Free Fire, Valorant, dll)</option>
+                        <option value="Chatting Grup Kelas & Komunikasi">Chatting Grup Kelas & Komunikasi</option>
                     </select>
                     @error('tujuan_penggunaan') <span class="text-rose-600 text-xs font-semibold mt-1 block">{{ $message }}</span> @enderror
                 </div>
@@ -107,27 +110,27 @@ new #[Layout('layouts.app')] class extends Component
                 <!-- 3. Aplikasi Paling Menyita Waktu -->
                 <div>
                     <label class="block text-xs font-bold text-gray-800 mb-2">
-                        3. Aplikasi atau platform apa yang paling sering membuat Anda lupa waktu / terdistraksi?
+                        3. Aplikasi atau aktivitas digital apa yang paling sering membuat Anda lupa waktu / terdistraksi?
                     </label>
-                    <input type="text" wire:model="aplikasi_distraksi" placeholder="Contoh: TikTok FYP, Instagram Reels, Game Mobile" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="aplikasi_distraksi" placeholder="Contoh: Video pendek TikTok/Reels, gim daring, notifikasi grup chat" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                     @error('aplikasi_distraksi') <span class="text-rose-600 text-xs font-semibold mt-1 block">{{ $message }}</span> @enderror
                 </div>
 
                 <!-- 4. Situasi Pemicu Kompulsif -->
                 <div>
                     <label class="block text-xs font-bold text-gray-800 mb-2">
-                        4. Dalam situasi apa Anda biasanya terdorong untuk membuka ponsel secara refleks?
+                        4. Dalam situasi apa Anda biasanya terdorong untuk membuka gawai secara refleks?
                     </label>
-                    <input type="text" wire:model="situasi_pemicu" placeholder="Contoh: Saat mulai merasa bosan mengerjakan tugas, saat sendirian, sebelum tidur" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="situasi_pemicu" placeholder="Contoh: Saat ada notifikasi masuk ketika belajar, bosan mengerjakan PR, atau sebelum tidur" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                     @error('situasi_pemicu') <span class="text-rose-600 text-xs font-semibold mt-1 block">{{ $message }}</span> @enderror
                 </div>
 
                 <!-- 5. Dampak yang Dirasakan -->
                 <div>
                     <label class="block text-xs font-bold text-gray-800 mb-2">
-                        5. Apa dampak negatif yang Anda rasakan dari kebiasaan digital tersebut? (Opsional)
+                        5. Apa dampak yang Anda rasakan pada belajar, tidur, atau kegiatan sehari-hari? (Opsional)
                     </label>
-                    <textarea wire:model="dampak_negatif" rows="2" placeholder="Contoh: Sering begadang, tugas sekolah tertunda, mata cepat lelah, susah berkonsentrasi saat belajar" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500"></textarea>
+                    <textarea wire:model="dampak_negatif" rows="2" placeholder="Contoh: Tugas tertunda karena menonton video pendek, tidur terlalu malam, atau sulit fokus di kelas" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500"></textarea>
                     @error('dampak_negatif') <span class="text-rose-600 text-xs font-semibold mt-1 block">{{ $message }}</span> @enderror
                 </div>
 

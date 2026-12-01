@@ -87,9 +87,9 @@ new #[Layout('layouts.app')] class extends Component
                 <!-- 1. Tujuan Perubahan -->
                 <div>
                     <label class="block text-xs font-bold text-gray-800 mb-1">
-                        1. Tujuan / Target Perubahan (SMART)
+                        1. Tujuan / Target Perubahan Kebiasaan
                     </label>
-                    <input type="text" wire:model="tujuan_perubahan" placeholder="Contoh: Mengurangi screen time media sosial menjadi 1 jam/hari" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="tujuan_perubahan" placeholder="Contoh: Menyelesaikan 1 bagian tugas sekolah sebelum membuka video pendek/gim" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                     @error('tujuan_perubahan') <span class="text-rose-600 text-xs font-semibold">{{ $message }}</span> @enderror
                 </div>
 
@@ -98,7 +98,7 @@ new #[Layout('layouts.app')] class extends Component
                     <label class="block text-xs font-bold text-gray-800 mb-1">
                         2. Langkah Tindakan Spesifik
                     </label>
-                    <textarea wire:model="langkah_tindakan" rows="3" placeholder="Contoh: Mengatur batas waktu aplikasi 30 menit, meletakkan HP di laci saat belajar, dan mematikan notifikasi non-akademik" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500"></textarea>
+                    <textarea wire:model="langkah_tindakan" rows="3" placeholder="Contoh: Mengaktifkan mode fokus, meletakkan HP jauh dari meja belajar, dan menonaktifkan notifikasi gim/medsos saat belajar" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500"></textarea>
                     @error('langkah_tindakan') <span class="text-rose-600 text-xs font-semibold">{{ $message }}</span> @enderror
                 </div>
 
@@ -107,16 +107,16 @@ new #[Layout('layouts.app')] class extends Component
                     <label class="block text-xs font-bold text-gray-800 mb-1">
                         3. Waktu & Frekuensi Pelaksanaan
                     </label>
-                    <input type="text" wire:model="waktu_pelaksanaan" placeholder="Contoh: Setiap hari Senin - Jumat pukul 19.00 - 21.00" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="waktu_pelaksanaan" placeholder="Contoh: Setiap malam Senin - Jumat pukul 19.00 - 20.30" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                     @error('waktu_pelaksanaan') <span class="text-rose-600 text-xs font-semibold">{{ $message }}</span> @enderror
                 </div>
 
                 <!-- 4. Indikator Keberhasilan -->
                 <div>
                     <label class="block text-xs font-bold text-gray-800 mb-1">
-                        4. Indikator Keberhasilan Sederhana
+                        4. Tanda Kemajuan / Indikator Sederhana
                     </label>
-                    <input type="text" wire:model="indikator_keberhasilan" placeholder="Contoh: Tugas sekolah selesai sebelum jam 21.00 tanpa membuka TikTok" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="indikator_keberhasilan" placeholder="Contoh: Tugas sekolah selesai sebelum jam 21.00 dan tidur sebelum jam 22.00" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                     @error('indikator_keberhasilan') <span class="text-rose-600 text-xs font-semibold">{{ $message }}</span> @enderror
                 </div>
 

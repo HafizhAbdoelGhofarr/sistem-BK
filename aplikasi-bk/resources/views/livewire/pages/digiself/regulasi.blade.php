@@ -41,15 +41,15 @@ new #[Layout('layouts.app')] class extends Component
         </button>
     </div>
 
-    <!-- 1. Konten 5 Dimensi Regulasi Diri Sesuai Bab II Proposal -->
+    <!-- 1. Konten 5 Dimensi Regulasi Diri Sesuai Bab II Proposal SMA/SMK -->
     @if ($selectedTab === 'dimensi')
         <div class="space-y-6">
             <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm">
                 <div class="max-w-2xl">
-                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Landasan Konseptual Bab II</span>
-                    <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">5 Dimensi Regulasi Diri dalam Dunia Digital</h3>
+                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Landasan Konseptual Bab II Proposal</span>
+                    <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">5 Dimensi Regulasi Diri Peserta Didik SMA/SMK</h3>
                     <p class="text-xs text-gray-500 mt-1 leading-relaxed">
-                        Regulasi diri bukan sekadar menahan diri dari hiburan, tetapi proses sadar dalam mengenali tujuan, merencanakan tindakan, memantau kemajuan, dan mengevaluasi hasil.
+                        Dalam konteks digital, regulasi diri berarti menggunakan perangkat berdasarkan tujuan dan kebutuhan—bukan semata-mata mengikuti notifikasi atau dorongan sesaat.
                     </p>
                 </div>
 
@@ -57,18 +57,18 @@ new #[Layout('layouts.app')] class extends Component
                     <!-- Dimensi 1 -->
                     <div class="p-5 rounded-2xl bg-purple-50/60 border border-purple-100 space-y-2">
                         <div class="w-8 h-8 rounded-xl bg-purple-700 text-white flex items-center justify-center font-bold text-xs">1</div>
-                        <h4 class="font-bold text-sm text-gray-900">Penetapan Tujuan (Goal Setting)</h4>
+                        <h4 class="font-bold text-sm text-gray-900">Penetapan Tujuan</h4>
                         <p class="text-xs text-gray-600 leading-relaxed">
-                            Menetapkan tujuan penggunaan teknologi yang spesifik dan realistis. Contoh: Memutuskan hanya memakai gawai untuk mencari jurnal ilmiah saat jam 19.00 - 20.30.
+                            Menentukan tujuan yang jelas dan realistis. Contoh: Menyelesaikan satu bagian tugas sekolah sebelum membuka hiburan digital, atau membatasi pemeriksaan media sosial pada jam tertentu.
                         </p>
                     </div>
 
                     <!-- Dimensi 2 -->
                     <div class="p-5 rounded-2xl bg-indigo-50/60 border border-indigo-100 space-y-2">
                         <div class="w-8 h-8 rounded-xl bg-indigo-700 text-white flex items-center justify-center font-bold text-xs">2</div>
-                        <h4 class="font-bold text-sm text-gray-900">Pengelolaan Waktu (Time Management)</h4>
+                        <h4 class="font-bold text-sm text-gray-900">Perencanaan & Pengelolaan Waktu</h4>
                         <p class="text-xs text-gray-600 leading-relaxed">
-                            Menyusun jadwal berimbang antara tugas akademik, istirahat, komunikasi, dan hiburan. Memahami prioritas sehingga tugas tidak tertumpuk di akhir batas waktu.
+                            Menyusun jadwal yang seimbang antara belajar, istirahat, kegiatan sekolah/organisasi, aktivitas keluarga, dan hiburan agar tugas tidak menumpuk.
                         </p>
                     </div>
 
@@ -77,25 +77,25 @@ new #[Layout('layouts.app')] class extends Component
                         <div class="w-8 h-8 rounded-xl bg-blue-700 text-white flex items-center justify-center font-bold text-xs">3</div>
                         <h4 class="font-bold text-sm text-gray-900">Pengendalian Perhatian & Distraksi</h4>
                         <p class="text-xs text-gray-600 leading-relaxed">
-                            Mengenali stimulus pengganggu (notifikasi, dorongan scrolling), mengaktifkan mode hening (Do Not Disturb), dan menempatkan ponsel di luar jangkauan saat belajar.
+                            Mengenali pemicu gangguan seperti notifikasi, perpindahan aplikasi, gim, atau video pendek, lalu menerapkan mode fokus, meletakkan gawai jauh dari meja belajar, atau mematikan notifikasi tidak penting.
                         </p>
                     </div>
 
                     <!-- Dimensi 4 -->
                     <div class="p-5 rounded-2xl bg-emerald-50/60 border border-emerald-100 space-y-2">
                         <div class="w-8 h-8 rounded-xl bg-emerald-700 text-white flex items-center justify-center font-bold text-xs">4</div>
-                        <h4 class="font-bold text-sm text-gray-900">Pemantauan Perilaku (Self-Monitoring)</h4>
+                        <h4 class="font-bold text-sm text-gray-900">Pemantauan Perilaku</h4>
                         <p class="text-xs text-gray-600 leading-relaxed">
-                            Meninjau keselarasan antara rencana dan perilaku nyata. Mencatat durasi pemakaian layar harian dan mengamati hambatan apa saja yang dihadapi.
+                            Mencatat secara sederhana apakah target penggunaan teknologi terlaksana, situasi apa yang memudahkan atau menghambat, serta dampaknya terhadap kegiatan belajar.
                         </p>
                     </div>
 
                     <!-- Dimensi 5 -->
                     <div class="p-5 rounded-2xl bg-amber-50/60 border border-amber-100 space-y-2">
                         <div class="w-8 h-8 rounded-xl bg-amber-700 text-white flex items-center justify-center font-bold text-xs">5</div>
-                        <h4 class="font-bold text-sm text-gray-900">Evaluasi & Penyesuaian (Adaptation)</h4>
+                        <h4 class="font-bold text-sm text-gray-900">Evaluasi & Penyesuaian</h4>
                         <p class="text-xs text-gray-600 leading-relaxed">
-                            Menilai keberhasilan tanpa menghakimi diri sendiri saat target belum tercapai. Mengidentifikasi penyebab kendala dan merumuskan langkah penyesuaian baru.
+                            Menilai kemajuan tanpa menyalahkan diri sendiri saat target belum tercapai, mengenali hambatan utama, dan memperbaiki target atau strategi agar tetap realistis.
                         </p>
                     </div>
 
@@ -105,7 +105,7 @@ new #[Layout('layouts.app')] class extends Component
                             <span class="text-[10px] font-bold uppercase tracking-wider text-purple-200">Langkah Nyata</span>
                             <h4 class="font-extrabold text-sm mt-1">Siap Menyusun Rencana Aksi?</h4>
                             <p class="text-xs text-purple-100 mt-1 leading-relaxed">
-                                Terapkan dimensi regulasi diri ini ke dalam formulir Rencana Aksi pribadi Anda.
+                                Terapkan dimensi regulasi diri ini menjadi target harian yang sederhana di menu Rencana Aksi.
                             </p>
                         </div>
                         <div class="pt-3">
@@ -113,6 +113,35 @@ new #[Layout('layouts.app')] class extends Component
                                 Buat Rencana Aksi Sekarang &rarr;
                             </a>
                         </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Relevansi Regulasi Diri pada Kelas X, XI, dan XII SMA/SMK (Bab II.A.2.c) -->
+            <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Relevansi Berdasarkan Tingkat Kelas</span>
+                    <h4 class="text-lg font-extrabold text-gray-900 mt-0.5">Penerapan Regulasi Diri di Kelas X–XII SMA/SMK</h4>
+                    <p class="text-xs text-gray-500 mt-0.5">Target dan latihan bersifat fleksibel agar sesuai dengan kebutuhan masing-masing peserta didik.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
+                        <span class="text-xs font-extrabold text-purple-800">Kelas X</span>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Membangun kebiasaan belajar rutin, mengatur waktu tidur, dan menyesuaikan diri dengan tuntutan pembelajaran jenjang SMA/SMK.
+                        </p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
+                        <span class="text-xs font-extrabold text-purple-800">Kelas XI</span>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Menyeimbangkan tugas mata pelajaran, kegiatan organisasi/OSIS, praktik kejuruan (SMK), serta interaksi sosial tanpa kewalahan.
+                        </p>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
+                        <span class="text-xs font-extrabold text-purple-800">Kelas XII</span>
+                        <p class="text-xs text-gray-600 leading-relaxed">
+                            Mengatur fokus persiapan ujian sekolah, seleksi pendidikan lanjutan (SNBP/SNBT), atau persiapan memasuki dunia kerja secara mandiri.
+                        </p>
                     </div>
                 </div>
             </div>

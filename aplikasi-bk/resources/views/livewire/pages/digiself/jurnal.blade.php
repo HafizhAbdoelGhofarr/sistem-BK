@@ -88,7 +88,7 @@ new #[Layout('layouts.app')] class extends Component
             <div class="border-b border-gray-100 pb-4">
                 <span class="text-xs font-bold uppercase tracking-wider text-rose-700">Self-Evaluation Log</span>
                 <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">Tulis Catatan Hari Ini</h3>
-                <p class="text-xs text-gray-500 mt-1">Refleksikan bagaimana Anda mengelola perhatian dan gawai hari ini.</p>
+                <p class="text-xs text-gray-500 mt-1">Catat pelaksanaan rencana, hambatan, dan keberhasilan Anda tanpa menyalahkan diri sendiri. Bukan penilaian atau diagnosis psikologis.</p>
             </div>
 
             <form wire:submit.prevent="simpanJurnal" class="space-y-4">
@@ -145,7 +145,7 @@ new #[Layout('layouts.app')] class extends Component
                     <label class="block text-xs font-bold text-gray-800 mb-1">
                         Hambatan / Distraksi yang Muncul (Opsional)
                     </label>
-                    <input type="text" wire:model="hambatan" placeholder="Contoh: Notifikasi chat grup kelas/sekolah sempat memecah konsentrasi" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="hambatan" placeholder="Contoh: Notifikasi grup kelas atau ajakan main gim sempat memecah konsentrasi" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                 </div>
 
                 <!-- Langkah Penyesuaian Besok -->
@@ -153,7 +153,7 @@ new #[Layout('layouts.app')] class extends Component
                     <label class="block text-xs font-bold text-gray-800 mb-1">
                         Langkah Penyesuaian untuk Esok Hari (Opsional)
                     </label>
-                    <input type="text" wire:model="langkah_perbaikan" placeholder="Contoh: Besok aktifkan mode bisu saat belajar di perpustakaan" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="langkah_perbaikan" placeholder="Contoh: Besok aktifkan mode fokus & simpan ponsel di luar meja belajar" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                 </div>
 
                 <div class="pt-2">

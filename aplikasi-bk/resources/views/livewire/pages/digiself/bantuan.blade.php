@@ -63,7 +63,19 @@ new #[Layout('layouts.app')] class extends Component
             </svg>
         </div>
         <div class="text-xs text-amber-900 leading-relaxed">
-            <strong class="font-bold">Batas Penggunaan & Peran Konselor:</strong> DIGISELF adalah media digital pendukung edukasi dan refleksi diri, <em>bukan pengganti konseling langsung</em> dan <em>bukan alat diagnosis psikologis otomatis</em>. Apabila Anda merasa kebiasaan digital sudah mengganggu kesehatan mental, tidur, atau prestasi belajar / sekolah Anda, jangan ragu untuk berkonsultasi dengan Guru BK atau Konselor profesional.
+            <strong class="font-bold">Batas Penggunaan & Peran Guru BK:</strong> DIGISELF adalah media digital pendukung edukasi dan refleksi diri peserta didik SMA/SMK, <em>bukan pengganti konseling langsung</em>, <em>bukan alat diagnosis psikologis</em>, dan <em>bukan sistem pemantauan diam-diam</em>. Apabila kebiasaan digital atau konflik daring sudah mengganggu ketenangan, tidur, atau kegiatan belajar Anda, segera hubungi Guru BK sekolah atau orang dewasa tepercaya.
+        </div>
+    </div>
+
+    <!-- Panduan Aman Pelaporan Perundungan Siber (Bab II.D Proposal) -->
+    <div class="p-5 rounded-3xl bg-emerald-50/90 border border-emerald-200/90 shadow-xs flex items-start gap-3.5">
+        <div class="w-9 h-9 rounded-xl bg-emerald-600 text-white flex items-center justify-center flex-shrink-0 shadow-xs">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+        </div>
+        <div class="text-xs text-emerald-900 leading-relaxed">
+            <strong class="font-bold">Arahan Aman Jika Mengalami Perundungan Siber (Cyberbullying):</strong> Simpan tangkapan layar (<em>screenshot</em>) sebagai bukti di tempat aman, blokir dan laporkan akun pelaku, lalu sampaikan secara rahasia kepada <strong>Guru BK, Wali Kelas, atau orang tua/wali</strong>. Laporan ditangani dengan mengutamakan keselamatan Anda tanpa menyalahkan korban.
         </div>
     </div>
 
@@ -177,28 +189,31 @@ new #[Layout('layouts.app')] class extends Component
         <!-- Kolom Informasi Kontak & Jam Pelayanan BK -->
         <div class="space-y-6">
             <div class="bg-gradient-to-tr from-purple-900 to-indigo-900 text-white rounded-3xl p-6 shadow-sm space-y-4">
-                <span class="text-[10px] font-bold uppercase tracking-wider text-purple-200">Kontak Resmi BK</span>
-                <h4 class="font-extrabold text-base leading-snug">Ruang Konseling Bimbingan & Konseling</h4>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-purple-200">Kanal Layanan Sekolah</span>
+                <h4 class="font-extrabold text-base leading-snug">Ruang Bimbingan & Konseling Sekolah</h4>
                 <div class="text-xs space-y-2 text-purple-100">
                     <div class="flex items-start gap-2">
                         <svg class="w-4 h-4 text-purple-300 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                         </svg>
-                        <span>Gedung Pusat BK, Lantai 2</span>
+                        <span>Ruang BK SMA/SMK (Temui Guru BK / Wali Kelas)</span>
                     </div>
                     <div class="flex items-start gap-2">
                         <svg class="w-4 h-4 text-purple-300 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
                         </svg>
-                        <span>Senin - Jumat: 08.00 - 15.30 WIB</span>
+                        <span>Senin - Jumat: 07.30 - 15.00 WIB</span>
                     </div>
                     <div class="flex items-start gap-2">
                         <svg class="w-4 h-4 text-purple-300 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                         </svg>
-                        <span>konseling-bk@uinril.ac.id</span>
+                        <span>bk@sekolah.sch.id</span>
                     </div>
                 </div>
+                <p class="text-[11px] text-purple-200/80 pt-2 border-t border-white/10">
+                    Kanal bantuan dan jadwal konsultasi mengikuti kebijakan layanan BK sekolah masing-masing.
+                </p>
             </div>
 
             <!-- Riwayat Permohonan Konseling Pengguna -->
