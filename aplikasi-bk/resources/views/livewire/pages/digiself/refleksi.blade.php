@@ -59,7 +59,7 @@ new #[Layout('layouts.app')] class extends Component
     <x-digiself-header 
         active="refleksi" 
         title="Refleksi Kebiasaan Digital" 
-        description="Membantu mahasiswa/siswa meninjau tujuan, frekuensi, situasi pemicu, dan potensi distraksi penggunaan teknologi." 
+        description="Membantu siswa meninjau tujuan, frekuensi, situasi pemicu, dan potensi distraksi penggunaan teknologi." 
     />
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -95,7 +95,7 @@ new #[Layout('layouts.app')] class extends Component
                     </label>
                     <select wire:model="tujuan_penggunaan" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                         <option value="">-- Pilih Tujuan Terbanyak --</option>
-                        <option value="Tugas Kuliah & Materi Akademik">Tugas Kuliah & Materi Akademik</option>
+                        <option value="Tugas Sekolah & Materi Pembelajaran">Tugas Sekolah & Materi Pembelajaran</option>
                         <option value="Media Sosial (TikTok, Instagram, X/Twitter)">Media Sosial (TikTok, Instagram, X/Twitter)</option>
                         <option value="Streaming Video & Film (YouTube, Netflix)">Streaming Video & Film (YouTube, Netflix)</option>
                         <option value="Bermain Game Daring (Mobile Legends, Valorant, dll)">Bermain Game Daring (Mobile Legends, Valorant, dll)</option>
@@ -127,7 +127,7 @@ new #[Layout('layouts.app')] class extends Component
                     <label class="block text-xs font-bold text-gray-800 mb-2">
                         5. Apa dampak negatif yang Anda rasakan dari kebiasaan digital tersebut? (Opsional)
                     </label>
-                    <textarea wire:model="dampak_negatif" rows="2" placeholder="Contoh: Sering begadang, tugas kuliah tertunda, mata cepat lelah, susah berkonsentrasi saat belajar" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500"></textarea>
+                    <textarea wire:model="dampak_negatif" rows="2" placeholder="Contoh: Sering begadang, tugas sekolah tertunda, mata cepat lelah, susah berkonsentrasi saat belajar" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500"></textarea>
                     @error('dampak_negatif') <span class="text-rose-600 text-xs font-semibold mt-1 block">{{ $message }}</span> @enderror
                 </div>
 

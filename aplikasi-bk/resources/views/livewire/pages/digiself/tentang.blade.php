@@ -22,7 +22,7 @@ new #[Layout('layouts.app')] class extends Component
             <div>
                 <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Profil Produk Resmi</span>
                 <h3 class="text-xl sm:text-2xl font-extrabold text-gray-900 mt-0.5">DIGISELF (Digital Self-Development for Students)</h3>
-                <p class="text-xs text-gray-500 mt-1">Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Mahasiswa</p>
+                <p class="text-xs text-gray-500 mt-1">Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Diri Siswa</p>
             </div>
             <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-purple-100 text-purple-800 border border-purple-200">
                 Tahun Pengembangan 2026
@@ -32,11 +32,11 @@ new #[Layout('layouts.app')] class extends Component
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5 text-xs text-gray-700">
             <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                 <span class="font-bold text-purple-900 block uppercase tracking-wider text-[10px]">Jenis Produk</span>
-                <p class="leading-relaxed">Media digital bimbingan dan konseling berbasis edukasi, refleksi diri, dan pengembangan keterampilan regulasi mahasiswa.</p>
+                <p class="leading-relaxed">Media digital bimbingan dan konseling berbasis edukasi, refleksi diri, dan pengembangan keterampilan regulasi diri siswa.</p>
             </div>
             <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                 <span class="font-bold text-purple-900 block uppercase tracking-wider text-[10px]">Sasaran Pengguna</span>
-                <p class="leading-relaxed">Mahasiswa dan siswa perguruan tinggi / sekolah yang membutuhkan dukungan untuk meningkatkan literasi digital dan mengelola kebiasaan berteknologi.</p>
+                <p class="leading-relaxed">Siswa sekolah yang membutuhkan dukungan untuk meningkatkan literasi digital dan mengelola kebiasaan berteknologi secara positif dan seimbang.</p>
             </div>
             <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                 <span class="font-bold text-purple-900 block uppercase tracking-wider text-[10px]">Pendekatan Teoretis</span>
@@ -98,7 +98,7 @@ new #[Layout('layouts.app')] class extends Component
                     d. Pintu Masuk Layanan BK
                 </h4>
                 <p class="text-xs text-gray-600 leading-relaxed">
-                    DIGISELF diarahkan sebagai gerbang penghubung dan media pendukung awal. Mahasiswa yang butuh bimbingan mendalam diarahkan untuk menghubungi konselor BK.
+                    DIGISELF diarahkan sebagai gerbang penghubung dan media pendukung awal. Siswa yang butuh bimbingan mendalam diarahkan untuk berkonsultasi langsung dengan Guru BK sekolah.
                 </p>
             </div>
 

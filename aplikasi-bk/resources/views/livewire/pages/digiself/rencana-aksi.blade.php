@@ -116,7 +116,7 @@ new #[Layout('layouts.app')] class extends Component
                     <label class="block text-xs font-bold text-gray-800 mb-1">
                         4. Indikator Keberhasilan Sederhana
                     </label>
-                    <input type="text" wire:model="indikator_keberhasilan" placeholder="Contoh: Tugas kuliah selesai sebelum jam 21.00 tanpa membuka TikTok" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="indikator_keberhasilan" placeholder="Contoh: Tugas sekolah selesai sebelum jam 21.00 tanpa membuka TikTok" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                     @error('indikator_keberhasilan') <span class="text-rose-600 text-xs font-semibold">{{ $message }}</span> @enderror
                 </div>
 
