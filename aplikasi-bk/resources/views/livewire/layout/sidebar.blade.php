@@ -133,29 +133,43 @@ new class extends Component
             @endif
 
             <div class="px-3 pt-4 pb-1.5 text-[10px] font-extrabold uppercase tracking-wider text-purple-700">
-                DIGISELF (Siswa)
+                Kelola Konten &amp; Kurikulum
             </div>
 
-            <!-- Modul DIGISELF Siswa -->
-            <a href="{{ route('digiself.beranda') }}" wire:navigate
-               class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition duration-150 {{ request()->routeIs('digiself.*') ? 'bg-gradient-to-r from-purple-700 to-purple-600 text-white font-bold shadow-md shadow-purple-600/20' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50/70' }}">
-                <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                </svg>
-                <span>Modul DIGISELF</span>
-            </a>
+            <!-- Dropdown Modul DIGISELF (Dapat Diedit Admin & Guru BK) -->
+            <div x-data="{ openDigiselfMenu: {{ request()->routeIs('digiself.*') ? 'true' : 'false' }} }" class="space-y-1">
+                <button type="button" @click="openDigiselfMenu = !openDigiselfMenu"
+                        class="w-full flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl transition duration-150 {{ request()->routeIs('digiself.*') ? 'bg-gradient-to-r from-purple-700 to-purple-600 text-white font-bold shadow-md shadow-purple-600/20' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50/70' }}">
+                    <span class="flex items-center gap-3">
+                        <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                        </svg>
+                        <span>Kelola Modul DIGISELF</span>
+                    </span>
+                    <svg class="w-3.5 h-3.5 transition transform" :class="{ 'rotate-180': openDigiselfMenu }" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
 
-            <div class="px-3 pt-4 pb-1.5 text-[10px] font-extrabold uppercase tracking-wider text-gray-400">
-                Pedoman
+                <div x-show="openDigiselfMenu" x-transition class="pl-4 pr-1 py-1 space-y-0.5 border-l-2 border-purple-100 ml-4 text-[11px]">
+                    <a href="{{ route('digiself.beranda') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.beranda') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">1. Beranda</a>
+                    <a href="{{ route('digiself.literasi') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.literasi') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">2. Literasi Digital</a>
+                    <a href="{{ route('digiself.refleksi') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.refleksi') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">3. Refleksi Pembiasaan</a>
+                    <a href="{{ route('digiself.regulasi') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.regulasi') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">4. Regulasi Diri</a>
+                    <a href="{{ route('digiself.rencana-aksi') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.rencana-aksi') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">5. Rencana Aksi</a>
+                    <a href="{{ route('digiself.jurnal') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.jurnal') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">6. Jurnal &amp; Evaluasi</a>
+                    <a href="{{ route('digiself.bantuan') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.bantuan') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">7. Bantuan BK</a>
+                    <a href="{{ route('digiself.tentang') }}" wire:navigate class="block px-3 py-1.5 rounded-lg transition {{ request()->routeIs('digiself.tentang') ? 'bg-purple-100 text-purple-900 font-bold' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50' }}">8. Tentang &amp; Privasi</a>
+                </div>
             </div>
 
-            <!-- Tata Tertib (Bisa Diakses Admin & Guru BK) -->
+            <!-- Tata Tertib & Poin (Dapat Diedit Admin & Guru BK) -->
             <a href="{{ route('master.tata-tertib') }}" wire:navigate
                class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl transition duration-150 {{ request()->routeIs('master.tata-tertib') ? 'bg-gradient-to-r from-purple-700 to-purple-600 text-white font-bold shadow-md shadow-purple-600/20' : 'text-gray-600 hover:text-purple-700 hover:bg-purple-50/70' }}">
                 <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
                 </svg>
-                <span>Tata Tertib & Poin</span>
+                <span>Kelola Tata Tertib &amp; Poin</span>
             </a>
         </nav>
     </div>

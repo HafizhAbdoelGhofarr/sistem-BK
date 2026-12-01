@@ -119,7 +119,7 @@
             <!-- Pola Hiasan Latar Banner -->
             <div class="absolute -right-16 -bottom-16 w-80 h-80 bg-purple-500/20 rounded-full blur-3xl pointer-events-none"></div>
             <div class="absolute -top-12 right-24 w-48 h-48 bg-indigo-500/20 rounded-full blur-2xl pointer-events-none"></div>
-            <div class="absolute right-10 top-1/2 -translate-y-1/2 hidden xl:block opacity-15">
+            <div class="absolute right-10 top-1/2 -translate-y-1/2 hidden xl:block opacity-20">
                 <img src="{{ asset('images/digiself-logo.png') }}" alt="" aria-hidden="true" class="w-64 h-64 object-contain" />
             </div>
         </div>
@@ -332,7 +332,7 @@
         <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-gray-100 gap-3">
                 <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Modul Khusus Siswa / Mahasiswa</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Modul Khusus Peserta Didik SMA Kelas X–XII</span>
                     <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">DIGISELF: Literasi Digital & Regulasi Diri</h3>
                     <p class="text-xs text-gray-500 mt-0.5">Media Digital Bimbingan dan Konseling berbasis edukasi, refleksi diri, dan pembentukan kebiasaan positif</p>
                 </div>
@@ -361,7 +361,7 @@
                             02
                         </div>
                         <h4 class="font-bold text-xs text-gray-900 group-hover:text-purple-800">Literasi Digital</h4>
-                        <p class="text-[11px] text-gray-500 mt-1 leading-snug">4 dimensi materi: evaluasi info, etika, keamanan & privasi.</p>
+                        <p class="text-[11px] text-gray-500 mt-1 leading-snug">5 dimensi: cek fakta, privasi &amp; jejak digital, etika, cyberbullying, &amp; belajar.</p>
                     </div>
                     <span class="text-[10px] font-bold text-purple-700 mt-3 block">Materi & Kuis &rarr;</span>
                 </a>

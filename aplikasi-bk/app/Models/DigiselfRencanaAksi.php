@@ -20,6 +20,11 @@ class DigiselfRencanaAksi extends Model
         'waktu_pelaksanaan',
         'indikator_keberhasilan',
         'status',
+        'jawaban_json',
+    ];
+
+    protected $casts = [
+        'jawaban_json' => 'array',
     ];
 
     public function user(): BelongsTo
