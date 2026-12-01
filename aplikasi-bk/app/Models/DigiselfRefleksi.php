@@ -20,6 +20,11 @@ class DigiselfRefleksi extends Model
         'situasi_pemicu',
         'dampak_negatif',
         'catatan_refleksi',
+        'jawaban_json',
+    ];
+
+    protected $casts = [
+        'jawaban_json' => 'array',
     ];
 
     public function user(): BelongsTo
