@@ -125,11 +125,11 @@ new #[Layout('layouts.app')] class extends Component
 
             <!-- Studi Kasus Sesuai Proposal -->
             <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Contoh Kasus Nyata Mahasiswa</span>
-                <h5 class="text-sm font-bold text-gray-900">Pemberitahuan Dana Bantuan Kuliah di Grup Pesan</h5>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Contoh Kasus Nyata Siswa</span>
+                <h5 class="text-sm font-bold text-gray-900">Pemberitahuan Dana Bantuan Beasiswa / PIP di Grup Pesan</h5>
                 <p class="text-xs text-gray-600 leading-relaxed">
-                    Siswa/mahasiswa menerima broadcast pesan WhatsApp yang menyatakan adanya bantuan dana UKT Rp 2.500.000 dengan tautan Google Form mencurigakan yang meminta nomor induk, kata sandi email, dan foto KTP. 
-                    Tindakan literasi kritis: <strong>Jangan mengisi data!</strong> Segera cek pengumuman resmi di portal kampus / website kementerian resmi, dan laporkan pesan sebagai penipuan.
+                    Siswa menerima broadcast pesan WhatsApp yang menyatakan adanya bantuan beasiswa / PIP Rp 1.500.000 dengan tautan Google Form mencurigakan yang meminta nomor induk siswa (NISN), kata sandi email, dan foto identitas. 
+                    Tindakan literasi kritis: <strong>Jangan mengisi data!</strong> Segera konfirmasi ke pihak sekolah / Guru BK, dan laporkan pesan sebagai penipuan.
                 </p>
             </div>
         </div>
@@ -151,7 +151,7 @@ new #[Layout('layouts.app')] class extends Component
                     <div class="w-9 h-9 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-xs">A</div>
                     <h4 class="font-bold text-sm text-gray-900">Kekuatan Kata Sandi</h4>
                     <p class="text-xs text-gray-600 leading-relaxed">
-                        Gunakan kombinasi minimal 12 karakter yang memuat huruf besar, huruf kecil, angka, dan simbol unik. Hindari tanggal lahir atau nama diri. Jangan pernah gunakan kata sandi yang sama di akun bank/kampus dan media sosial.
+                        Gunakan kombinasi minimal 12 karakter yang memuat huruf besar, huruf kecil, angka, dan simbol unik. Hindari tanggal lahir atau nama diri. Jangan pernah gunakan kata sandi yang sama di akun sekolah/pembelajaran dan media sosial.
                     </p>
                 </div>
 
@@ -196,14 +196,14 @@ new #[Layout('layouts.app')] class extends Component
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
                 <div class="p-5 rounded-2xl bg-purple-50/60 border border-purple-100 space-y-2">
-                    <h4 class="font-bold text-sm text-purple-900">Etika Menghubungi Dosen / Guru BK</h4>
+                    <h4 class="font-bold text-sm text-purple-900">Etika Menghubungi Guru BK / Guru Pengajar</h4>
                     <p class="text-xs text-gray-600 leading-relaxed">
                         Saat mengirim pesan chat kepada pendidik, selalu gunakan format baku:
                     </p>
                     <ol class="text-xs text-gray-700 list-decimal pl-4 space-y-1">
                         <li>Ucapkan salam pembuka yang santun (Selamat pagi/siang atau Assalamu'alaikum).</li>
                         <li>Sampaikan permohonan maaf mengganggu waktu beliau.</li>
-                        <li>Perkenalkan identitas lengkap (Nama, Kelas/NIM, Program Studi).</li>
+                        <li>Perkenalkan identitas lengkap (Nama, Kelas, NIS).</li>
                         <li>Tuliskan maksud dan tujuan pesan secara ringkas dan jelas.</li>
                         <li>Ucapkan terima kasih dan salam penutup.</li>
                         <li>Perhatikan jam kerja wajar (hindari larut malam atau akhir pekan kecuali darurat).</li>
@@ -326,11 +326,11 @@ new #[Layout('layouts.app')] class extends Component
 
                 <!-- Soal 3 -->
                 <div class="p-5 rounded-2xl bg-purple-50/40 border border-purple-100 space-y-3">
-                    <p class="text-xs font-bold text-gray-800">3. Menghubungi Dosen Pembimbing atau Guru BK melalui aplikasi chat sebaiknya dilakukan dengan:</p>
+                    <p class="text-xs font-bold text-gray-800">3. Menghubungi Guru BK atau Wali Kelas melalui aplikasi chat sebaiknya dilakukan dengan:</p>
                     <div class="space-y-2 text-xs">
                         <label class="flex items-center gap-2 cursor-pointer">
                             <input type="radio" wire:model="q3" value="a" class="text-purple-600 focus:ring-purple-500">
-                            <span>A. Salam santun, memperkenalkan nama & kelas/NIM, maksud pesan yang jelas, pada jam kerja yang wajar.</span>
+                            <span>A. Salam santun, memperkenalkan nama & kelas, maksud pesan yang jelas, pada jam kerja yang wajar.</span>
                         </label>
                         <label class="flex items-center gap-2 cursor-pointer">
                             <input type="radio" wire:model="q3" value="b" class="text-purple-600 focus:ring-purple-500">

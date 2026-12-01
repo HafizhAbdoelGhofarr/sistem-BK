@@ -6,10 +6,6 @@
                     <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-purple-100 text-purple-800 border border-purple-200">
                         Semester Genap &bull; TA 2026/2027
                     </span>
-                    <span class="inline-flex items-center gap-1.5 text-xs text-emerald-600 font-semibold bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
-                        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span>
-                        Sidobe WA Aktif
-                    </span>
                 </div>
                 <h2 class="font-extrabold text-2xl sm:text-3xl text-gray-900 leading-tight tracking-tight mt-1.5">
                     Dashboard DIGISELF
@@ -123,10 +119,8 @@
             <!-- Pola Hiasan Latar Banner -->
             <div class="absolute -right-16 -bottom-16 w-80 h-80 bg-purple-500/20 rounded-full blur-3xl pointer-events-none"></div>
             <div class="absolute -top-12 right-24 w-48 h-48 bg-indigo-500/20 rounded-full blur-2xl pointer-events-none"></div>
-            <div class="absolute right-10 top-1/2 -translate-y-1/2 hidden xl:block opacity-15">
-                <svg class="w-64 h-64 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-                </svg>
+            <div class="absolute right-10 top-1/2 -translate-y-1/2 hidden xl:block opacity-20">
+                <img src="{{ asset('images/digiself-logo.png') }}" alt="" aria-hidden="true" class="w-64 h-64 object-contain" />
             </div>
         </div>
 
@@ -338,7 +332,7 @@
         <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-gray-100 gap-3">
                 <div>
-                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Modul Khusus Siswa / Mahasiswa</span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Modul Khusus Siswa</span>
                     <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">DIGISELF: Literasi Digital & Regulasi Diri</h3>
                     <p class="text-xs text-gray-500 mt-0.5">Media Digital Bimbingan dan Konseling berbasis edukasi, refleksi diri, dan pembentukan kebiasaan positif</p>
                 </div>

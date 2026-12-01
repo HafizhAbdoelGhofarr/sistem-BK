@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>DIGISELF - Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Mahasiswa</title>
+        <title>DIGISELF - Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Diri Siswa</title>
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
@@ -13,7 +13,7 @@
         <!-- Styles / Scripts -->
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
-    <body class="antialiased font-sans bg-slate-50 text-gray-800 min-h-screen flex flex-col justify-between relative overflow-x-hidden selection:bg-purple-600 selection:text-white"
+    <body class="antialiased font-sans bg-brand-50 text-gray-800 min-h-screen flex flex-col justify-between relative overflow-x-hidden selection:bg-purple-600 selection:text-white"
           x-data="{ activeTab: 'siswa' }">
         
         <!-- Background Dekoratif Mewah (Mesh Gradient + Subtle Dot Grid) -->
@@ -25,7 +25,7 @@
             <svg class="absolute inset-0 w-full h-full opacity-[0.25]" xmlns="http://www.w3.org/2000/svg">
                 <defs>
                     <pattern id="welcome-dot-pattern" width="28" height="28" patternUnits="userSpaceOnUse">
-                        <circle cx="2" cy="2" r="1.2" fill="#7C3AED" />
+                        <circle cx="2" cy="2" r="1.2" fill="#17736D" />
                     </pattern>
                 </defs>
                 <rect width="100%" height="100%" fill="url(#welcome-dot-pattern)" />
@@ -77,7 +77,7 @@
                 <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight max-w-4xl leading-tight">
                     Penguatan Literasi Digital, <br class="hidden sm:inline" />
                     <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-700 via-purple-600 to-indigo-600">
-                        Regulasi Diri Mahasiswa & Siswa
+                        Regulasi Diri Siswa
                     </span>
                 </h1>
 
@@ -316,7 +316,7 @@
                         <div class="md:col-span-2 space-y-3">
                             <x-application-logo />
                             <p class="text-xs text-gray-500 leading-relaxed max-w-md">
-                                DIGISELF: Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Mahasiswa / Siswa. Dikembangkan di Program Studi Bimbingan dan Konseling Pendidikan Islam, Fakultas Tarbiyah dan Keguruan, UIN Raden Intan Lampung.
+                                DIGISELF: Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Diri Siswa. Dikembangkan di Program Studi Bimbingan dan Konseling Pendidikan Islam, Fakultas Tarbiyah dan Keguruan, UIN Raden Intan Lampung.
                             </p>
                         </div>
 

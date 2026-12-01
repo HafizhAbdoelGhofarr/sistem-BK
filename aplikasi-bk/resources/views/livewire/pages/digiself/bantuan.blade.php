@@ -63,7 +63,7 @@ new #[Layout('layouts.app')] class extends Component
             </svg>
         </div>
         <div class="text-xs text-amber-900 leading-relaxed">
-            <strong class="font-bold">Batas Penggunaan & Peran Konselor:</strong> DIGISELF adalah media digital pendukung edukasi dan refleksi diri, <em>bukan pengganti konseling langsung</em> dan <em>bukan alat diagnosis psikologis otomatis</em>. Apabila Anda merasa kebiasaan digital sudah mengganggu kesehatan mental, tidur, atau perkuliahan Anda, jangan ragu untuk berkonsultasi dengan Guru BK atau Konselor profesional.
+            <strong class="font-bold">Batas Penggunaan & Peran Konselor:</strong> DIGISELF adalah media digital pendukung edukasi dan refleksi diri, <em>bukan pengganti konseling langsung</em> dan <em>bukan alat diagnosis psikologis otomatis</em>. Apabila Anda merasa kebiasaan digital sudah mengganggu kesehatan mental, tidur, atau prestasi belajar / sekolah Anda, jangan ragu untuk berkonsultasi dengan Guru BK atau Konselor profesional.
         </div>
     </div>
 
@@ -102,7 +102,7 @@ new #[Layout('layouts.app')] class extends Component
                     Akademik Terbengkalai
                 </span>
                 <p class="text-[11px] text-gray-600 leading-relaxed">
-                    Nilai mata pelajaran/kuliah merosot tajam, bolos berulang, atau tugas penting diabaikan karena dorongan membuka game/gawai.
+                    Nilai mata pelajaran sekolah merosot tajam, bolos berulang, atau tugas penting diabaikan karena dorongan membuka game/gawai.
                 </p>
             </div>
 

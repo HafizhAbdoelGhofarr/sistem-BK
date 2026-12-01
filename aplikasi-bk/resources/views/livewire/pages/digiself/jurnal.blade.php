@@ -145,7 +145,7 @@ new #[Layout('layouts.app')] class extends Component
                     <label class="block text-xs font-bold text-gray-800 mb-1">
                         Hambatan / Distraksi yang Muncul (Opsional)
                     </label>
-                    <input type="text" wire:model="hambatan" placeholder="Contoh: Notifikasi chat grup kampus sempat memecah konsentrasi" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                    <input type="text" wire:model="hambatan" placeholder="Contoh: Notifikasi chat grup kelas/sekolah sempat memecah konsentrasi" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                 </div>
 
                 <!-- Langkah Penyesuaian Besok -->

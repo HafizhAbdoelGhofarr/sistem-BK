@@ -27,7 +27,7 @@ new #[Layout('layouts.app')] class extends Component
     <x-digiself-header 
         active="beranda" 
         title="Beranda DIGISELF" 
-        description="Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Mahasiswa / Siswa" 
+        description="Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Diri Siswa" 
     />
 
     <!-- Hero Banner Utama DIGISELF -->
@@ -46,7 +46,7 @@ new #[Layout('layouts.app')] class extends Component
             </h2>
             
             <p class="mt-3 text-xs sm:text-sm text-purple-100/90 leading-relaxed">
-                DIGISELF dirancang secara sistematis untuk mendampingi mahasiswa/siswa dalam mengenali kebiasaan penggunaan gawai, memilah informasi digital secara kritis, mengendalikan distraksi layar, dan menyusun rencana aksi regulasi diri yang terukur.
+                DIGISELF dirancang secara sistematis untuk mendampingi siswa dalam mengenali kebiasaan penggunaan gawai, memilah informasi digital secara kritis, mengendalikan distraksi layar, dan menyusun rencana aksi regulasi diri yang terukur.
             </p>
 
             <div class="mt-6 flex flex-wrap items-center gap-3">
