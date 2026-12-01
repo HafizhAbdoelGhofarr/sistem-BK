@@ -20,10 +20,12 @@ class DigiselfJurnalEvaluasi extends Model
         'pengalaman_harian',
         'hambatan',
         'langkah_perbaikan',
+        'jawaban_json',
     ];
 
     protected $casts = [
         'tanggal' => 'date',
+        'jawaban_json' => 'array',
     ];
 
     public function user(): BelongsTo
