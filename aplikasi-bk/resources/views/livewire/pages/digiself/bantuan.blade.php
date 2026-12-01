@@ -10,6 +10,21 @@ new #[Layout('layouts.app')] class extends Component
     public $urgensi = 'sedang';
     public $cerita_kendala = '';
 
+    // State Tanggapan Staff (Admin / Guru BK)
+    public ?int $editingPermohonanId = null;
+    public string $statusPermohonan = 'menunggu';
+    public string $tanggapanKonselor = '';
+
+    private function authorizeStaff(): void
+    {
+        abort_unless(auth()->check() && auth()->user()->hasAnyRole(['admin', 'guru_bk']), 403);
+    }
+
+    public function canManage(): bool
+    {
+        return auth()->check() && auth()->user()->hasAnyRole(['admin', 'guru_bk']);
+    }
+
     public function rules(): array
     {
         return [
@@ -34,15 +49,58 @@ new #[Layout('layouts.app')] class extends Component
         $this->reset(['topik', 'cerita_kendala']);
         $this->urgensi = 'sedang';
 
-        session()->flash('success', 'Permohonan bantuan konseling telah terkirim kepada Guru/Konselor BK!');
+        session()->flash('success', 'Permohonan bantuan konseling telah terkirim kepada Guru BK sekolah!');
+    }
+
+    public function bukaTanggapan(int $id): void
+    {
+        $this->authorizeStaff();
+
+        $item = DigiselfBantuanBk::findOrFail($id);
+        $this->editingPermohonanId = $item->id;
+        $this->statusPermohonan = $item->status;
+        $this->tanggapanKonselor = $item->tanggapan_konselor ?? '';
+    }
+
+    public function simpanTanggapan(): void
+    {
+        $this->authorizeStaff();
+
+        $this->validate([
+            'statusPermohonan' => 'required|in:menunggu,dijadwalkan,selesai',
+            'tanggapanKonselor' => 'nullable|string|max:1500',
+        ]);
+
+        $item = DigiselfBantuanBk::findOrFail($this->editingPermohonanId);
+        $item->update([
+            'status' => $this->statusPermohonan,
+            'tanggapan_konselor' => $this->tanggapanKonselor ?: null,
+        ]);
+
+        $this->editingPermohonanId = null;
+        session()->flash('success', 'Status dan tanggapan konseling siswa berhasil diperbarui!');
+    }
+
+    public function hapusPermohonan(int $id): void
+    {
+        $this->authorizeStaff();
+
+        DigiselfBantuanBk::findOrFail($id)->delete();
+        session()->flash('success', 'Data permohonan bantuan konseling berhasil dihapus.');
     }
 
     public function with(): array
     {
+        $canManage = $this->canManage();
+
         return [
+            'canManage' => $canManage,
             'riwayatBantuan' => DigiselfBantuanBk::where('user_id', auth()->id())
                 ->latest()
                 ->get(),
+            'semuaPermohonanSiswa' => $canManage
+                ? DigiselfBantuanBk::with('user')->latest()->get()
+                : collect(),
         ];
     }
 }; ?>
@@ -55,6 +113,9 @@ new #[Layout('layouts.app')] class extends Component
         description="Informasi akses bantuan profesional, panduan kapan memerlukan konselor, dan formulir permohonan bimbingan konseling." 
     />
 
+    <!-- Panel Informasi Jadwal & Kanal Bantuan BK Terkini (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="bantuan" judulSeksi="Informasi Jadwal & Kanal Bantuan BK Terkini" />
+
     <!-- Notice Penting Sesuai Bab II & III Proposal -->
     <div class="p-5 rounded-3xl bg-amber-50/90 border border-amber-200/90 shadow-xs flex items-start gap-3.5">
         <div class="w-9 h-9 rounded-xl bg-amber-500 text-white flex items-center justify-center flex-shrink-0 shadow-xs">
@@ -63,7 +124,7 @@ new #[Layout('layouts.app')] class extends Component
             </svg>
         </div>
         <div class="text-xs text-amber-900 leading-relaxed">
-            <strong class="font-bold">Batas Penggunaan & Peran Guru BK:</strong> DIGISELF adalah media digital pendukung edukasi dan refleksi diri peserta didik SMA/SMK, <em>bukan pengganti konseling langsung</em>, <em>bukan alat diagnosis psikologis</em>, dan <em>bukan sistem pemantauan diam-diam</em>. Apabila kebiasaan digital atau konflik daring sudah mengganggu ketenangan, tidur, atau kegiatan belajar Anda, segera hubungi Guru BK sekolah atau orang dewasa tepercaya.
+            <strong class="font-bold">Batas Penggunaan & Peran Guru BK:</strong> DIGISELF adalah media digital pendukung edukasi dan refleksi diri peserta didik SMA, <em>bukan pengganti konseling langsung</em>, <em>bukan alat diagnosis psikologis</em>, dan <em>bukan sistem pemantauan diam-diam</em>. Apabila kebiasaan digital atau konflik daring sudah mengganggu ketenangan, tidur, atau kegiatan belajar Anda, segera hubungi Guru BK sekolah atau orang dewasa tepercaya.
         </div>
     </div>
 
@@ -78,6 +139,81 @@ new #[Layout('layouts.app')] class extends Component
             <strong class="font-bold">Arahan Aman Jika Mengalami Perundungan Siber (Cyberbullying):</strong> Simpan tangkapan layar (<em>screenshot</em>) sebagai bukti di tempat aman, blokir dan laporkan akun pelaku, lalu sampaikan secara rahasia kepada <strong>Guru BK, Wali Kelas, atau orang tua/wali</strong>. Laporan ditangani dengan mengutamakan keselamatan Anda tanpa menyalahkan korban.
         </div>
     </div>
+
+    <!-- Panel Khusus Admin & Guru BK: Kelola Permohonan Bantuan Konseling Masuk -->
+    @if ($canManage)
+        <div class="bg-white/95 backdrop-blur-md border border-purple-200 rounded-3xl p-6 sm:p-8 shadow-sm space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gray-100 pb-3">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Panel Staff (Admin &amp; Guru BK)</span>
+                    <h3 class="text-lg font-extrabold text-gray-900 mt-0.5">Daftar Permohonan Konseling Siswa Masuk</h3>
+                </div>
+                <span class="text-xs font-bold bg-purple-50 text-purple-800 px-3 py-1 rounded-full border border-purple-200 self-start sm:self-auto">
+                    {{ $semuaPermohonanSiswa->count() }} Permohonan
+                </span>
+            </div>
+
+            @if ($semuaPermohonanSiswa->isEmpty())
+                <p class="text-xs text-gray-400 py-4 text-center">Belum ada permohonan bantuan konseling yang dikirimkan oleh siswa.</p>
+            @else
+                <div class="space-y-3">
+                    @foreach ($semuaPermohonanSiswa as $req)
+                        <div class="p-4 rounded-2xl bg-purple-50/40 border border-purple-100 space-y-2 text-xs">
+                            <div class="flex flex-wrap items-center justify-between gap-2">
+                                <div class="flex flex-wrap items-center gap-2">
+                                    <span class="font-extrabold text-gray-900">{{ $req->user->name ?? 'Siswa' }}</span>
+                                    <span class="px-2 py-0.5 rounded text-[10px] font-bold uppercase {{ $req->urgensi === 'tinggi' ? 'bg-rose-100 text-rose-800' : ($req->urgensi === 'sedang' ? 'bg-amber-100 text-amber-800' : 'bg-purple-100 text-purple-800') }}">
+                                        Urgensi: {{ $req->urgensi }}
+                                    </span>
+                                    <span class="px-2 py-0.5 rounded-full text-[10px] font-bold uppercase {{ $req->status === 'selesai' ? 'bg-emerald-100 text-emerald-800' : ($req->status === 'dijadwalkan' ? 'bg-indigo-100 text-indigo-800' : 'bg-amber-100 text-amber-800') }}">
+                                        {{ $req->status }}
+                                    </span>
+                                </div>
+                                <div class="flex items-center gap-1.5">
+                                    <button wire:click="bukaTanggapan({{ $req->id }})" type="button" class="px-2.5 py-1 rounded-lg bg-white border border-purple-200 text-purple-700 hover:bg-purple-100 font-bold text-[11px] transition">
+                                        Edit / Tanggapi
+                                    </button>
+                                    <button wire:click="hapusPermohonan({{ $req->id }})" wire:confirm="Hapus permohonan konseling ini?" type="button" class="px-2.5 py-1 rounded-lg bg-white border border-rose-200 text-rose-600 hover:bg-rose-50 font-bold text-[11px] transition">
+                                        Hapus
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="font-bold text-gray-800">{{ $req->topik }}</p>
+                            <p class="text-gray-600 leading-relaxed">{{ $req->cerita_kendala }}</p>
+                            @if ($req->tanggapan_konselor)
+                                <div class="p-2.5 rounded-xl bg-white border border-emerald-200 text-emerald-900 text-[11px]">
+                                    <strong>Tanggapan Guru BK:</strong> {{ $req->tanggapan_konselor }}
+                                </div>
+                            @endif
+
+                            @if ($editingPermohonanId === $req->id)
+                                <form wire:submit.prevent="simpanTanggapan" class="pt-3 mt-2 border-t border-purple-200 space-y-3">
+                                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                        <div>
+                                            <label class="block text-[11px] font-bold text-gray-700 mb-1">Ubah Status</label>
+                                            <select wire:model="statusPermohonan" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                                                <option value="menunggu">Menunggu</option>
+                                                <option value="dijadwalkan">Dijadwalkan</option>
+                                                <option value="selesai">Selesai</option>
+                                            </select>
+                                        </div>
+                                        <div class="sm:col-span-2">
+                                            <label class="block text-[11px] font-bold text-gray-700 mb-1">Catatan / Jadwal Tanggapan untuk Siswa</label>
+                                            <input type="text" wire:model="tanggapanKonselor" placeholder="Contoh: Silakan datang ke Ruang BK hari Rabu pukul 09.30 WIB" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
+                                        </div>
+                                    </div>
+                                    <div class="flex justify-end gap-2">
+                                        <button type="button" wire:click="$set('editingPermohonanId', null)" class="px-3 py-1.5 rounded-xl text-xs font-bold text-gray-600 hover:bg-gray-100">Batal</button>
+                                        <button type="submit" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-purple-700 text-white hover:bg-purple-800">Simpan Tanggapan</button>
+                                    </div>
+                                </form>
+                            @endif
+                        </div>
+                    @endforeach
+                </div>
+            @endif
+        </div>
+    @endif
 
     <!-- 1. Kapan Perlu Mencari Bantuan Profesional? -->
     <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-4">
@@ -196,7 +332,7 @@ new #[Layout('layouts.app')] class extends Component
                         <svg class="w-4 h-4 text-purple-300 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                         </svg>
-                        <span>Ruang BK SMA/SMK (Temui Guru BK / Wali Kelas)</span>
+                        <span>Ruang BK SMA (Temui Guru BK / Wali Kelas)</span>
                     </div>
                     <div class="flex items-start gap-2">
                         <svg class="w-4 h-4 text-purple-300 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -236,6 +372,11 @@ new #[Layout('layouts.app')] class extends Component
                                     </span>
                                 </div>
                                 <p class="text-gray-600 text-[11px] line-clamp-2">{{ $item->cerita_kendala }}</p>
+                                @if ($item->tanggapan_konselor)
+                                    <div class="p-2 rounded-xl bg-white border border-emerald-200 text-[11px] text-emerald-900">
+                                        <strong>Tanggapan BK:</strong> {{ $item->tanggapan_konselor }}
+                                    </div>
+                                @endif
                                 <span class="text-[10px] text-gray-400 block pt-1 border-t border-purple-100/60">{{ $item->created_at->translatedFormat('d M Y, H:i') }}</span>
                             </div>
                         @endforeach

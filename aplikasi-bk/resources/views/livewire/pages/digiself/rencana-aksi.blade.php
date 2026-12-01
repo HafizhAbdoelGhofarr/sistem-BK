@@ -74,6 +74,9 @@ new #[Layout('layouts.app')] class extends Component
         description="Mengarahkan hasil refleksi kebiasaan menjadi langkah perubahan perilaku digital yang spesifik, terencana, dan realistis." 
     />
 
+    <!-- Panel Panduan Rencana Aksi Terbaru (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="rencana-aksi" judulSeksi="Panduan Penyusunan Rencana Aksi Tahun Ajaran Ini" />
+
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <!-- Kolom Kiri: Form Penyusunan Rencana Aksi -->
         <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">

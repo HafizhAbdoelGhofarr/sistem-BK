@@ -7,7 +7,7 @@ new #[Layout('layouts.app')] class extends Component
 {
     public $activeTab = 'kritis'; // 'kritis', 'keamanan', 'etika', 'cyberbullying', 'belajar', 'kuis'
 
-    // Kuis Interaktif State (5 Soal Sesuai 5 Dimensi Proposal SMA/SMK)
+    // Kuis Interaktif State (5 Soal Sesuai 5 Dimensi Proposal SMA)
     public $q1 = null;
     public $q2 = null;
     public $q3 = null;
@@ -41,7 +41,7 @@ new #[Layout('layouts.app')] class extends Component
 
         $this->score = $currentScore;
         if ($this->score >= 80) {
-            $this->feedback = 'Luar biasa! Anda memahami 5 dimensi literasi digital SMA/SMK secara kritis, aman, etis, anti-perundungan, dan produktif untuk belajar.';
+            $this->feedback = 'Luar biasa! Anda memahami 5 dimensi literasi digital SMA secara kritis, aman, etis, anti-perundungan, dan produktif untuk belajar.';
         } else {
             $this->feedback = 'Bagus! Cermati kembali materi cek fakta, jejak digital, etika berbagi konten, penanganan cyberbullying, dan penggunaan teknologi untuk belajar.';
         }
@@ -53,8 +53,11 @@ new #[Layout('layouts.app')] class extends Component
     <x-digiself-header 
         active="literasi" 
         title="Literasi Digital" 
-        description="5 Dimensi Literasi Digital SMA/SMK: cek fakta, keamanan & jejak digital, etika komunikasi, pencegahan cyberbullying, dan teknologi untuk belajar." 
+        description="5 Dimensi Literasi Digital SMA: cek fakta, keamanan & jejak digital, etika komunikasi, pencegahan cyberbullying, dan teknologi untuk belajar." 
     />
+
+    <!-- Panel Suplemen Materi & Informasi Terbaru (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="literasi" judulSeksi="Materi & Informasi Terbaru Literasi Digital" />
 
     <!-- Tab Selector 5 Dimensi (Bab II.A.1.b Proposal) + Kuis -->
     <div class="flex overflow-x-auto pb-1 gap-2 border-b border-purple-100">
@@ -136,9 +139,9 @@ new #[Layout('layouts.app')] class extends Component
                 </div>
             </div>
 
-            <!-- Contoh Kasus Sekolah SMA/SMK Sesuai Proposal Bab III.C.2 -->
+            <!-- Contoh Kasus Sekolah SMA Sesuai Proposal Bab III.C.2 -->
             <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Contoh Kasus Sekolah SMA/SMK</span>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Contoh Kasus Sekolah SMA</span>
                 <h5 class="text-sm font-bold text-gray-900">Informasi Viral di Grup Kelas & Tautan Bantuan PIP Palsu</h5>
                 <p class="text-xs text-gray-600 leading-relaxed">
                     Beredar pesan berantai di grup kelas mengenai "Pencairan Bantuan PIP Rp 1.500.000 Hari Ini" lengkap dengan tautan formulir tidak resmi yang meminta NISN, kata sandi email, dan foto kartu pelajar.
@@ -242,7 +245,7 @@ new #[Layout('layouts.app')] class extends Component
 
             <!-- Contoh Kasus Sekolah -->
             <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200 space-y-2">
-                <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Contoh Kasus Sekolah SMA/SMK</span>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-purple-700">Contoh Kasus Sekolah SMA</span>
                 <h5 class="text-sm font-bold text-gray-900">Mengunggah Foto Candid Teman Tanpa Izin di Media Sosial</h5>
                 <p class="text-xs text-gray-600 leading-relaxed">
                     Saat jam istirahat, seorang teman memotret teman lain yang sedang tertidur lalu mengunggahnya ke story dengan keterangan yang menertawakan.
@@ -321,7 +324,7 @@ new #[Layout('layouts.app')] class extends Component
                 <div class="p-5 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-2">
                     <h4 class="font-bold text-sm text-purple-900">Pencarian Sumber Belajar Kredibel</h4>
                     <p class="text-xs text-gray-600 leading-relaxed">
-                        Gunakan kata kunci spesifik di mesin pencari dan prioritaskan sumber pendidikan tepercaya (buku digital Kemendikbud, situs edukasi resmi, video pembelajaran terverifikasi) untuk memahami konsep pelajaran maupun praktik kejuruan SMK.
+                        Gunakan kata kunci spesifik di mesin pencari dan prioritaskan sumber pendidikan tepercaya (buku digital Kemendikbud, situs edukasi resmi, video pembelajaran terverifikasi) untuk memahami konsep materi pelajaran sekolah.
                     </p>
                 </div>
 
@@ -342,14 +345,14 @@ new #[Layout('layouts.app')] class extends Component
         </div>
     @endif
 
-    <!-- Konten Tab 6: Kuis Pemahaman Literasi Digital (5 Soal SMA/SMK) -->
+    <!-- Konten Tab 6: Kuis Pemahaman Literasi Digital (5 Soal SMA) -->
     @if ($activeTab === 'kuis')
         <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
             <div class="flex items-center justify-between border-b border-gray-100 pb-4">
                 <div>
                     <span class="text-xs font-bold uppercase tracking-wider text-amber-700">Evaluasi Pemahaman Siswa</span>
                     <h3 class="text-xl font-extrabold text-gray-900">Uji Pemahaman 5 Dimensi Literasi Digital</h3>
-                    <p class="text-xs text-gray-500">Jawab 5 studi kasus kehidupan siswa SMA/SMK berikut. Tidak ada sanksi nilai—ini hanya untuk melatih kepekaan digital Anda.</p>
+                    <p class="text-xs text-gray-500">Jawab 5 studi kasus kehidupan siswa SMA berikut. Tidak ada sanksi nilai—ini hanya untuk melatih kepekaan digital Anda.</p>
                 </div>
             </div>
 

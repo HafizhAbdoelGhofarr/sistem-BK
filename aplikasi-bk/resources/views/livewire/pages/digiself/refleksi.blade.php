@@ -59,8 +59,11 @@ new #[Layout('layouts.app')] class extends Component
     <x-digiself-header 
         active="refleksi" 
         title="Refleksi Kebiasaan Digital" 
-        description="Membantu peserta didik SMA/SMK mengenali durasi, tujuan, situasi pemicu, dan dampak penggunaan gawai terhadap belajar & istirahat." 
+        description="Membantu peserta didik SMA mengenali durasi, tujuan, situasi pemicu, dan dampak penggunaan gawai terhadap belajar & istirahat." 
     />
+
+    <!-- Panel Panduan Refleksi Pembiasaan Terbaru (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="refleksi" judulSeksi="Panduan & Tema Refleksi Pembiasaan Terkini" />
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <!-- Kolom Kiri: Form Refleksi Interaktif -->
@@ -98,7 +101,7 @@ new #[Layout('layouts.app')] class extends Component
                     </label>
                     <select wire:model="tujuan_penggunaan" class="w-full text-xs rounded-xl border-gray-200 focus:border-purple-500 focus:ring-purple-500">
                         <option value="">-- Pilih Tujuan Terbanyak --</option>
-                        <option value="Tugas Sekolah, Praktik Kejuruan & Belajar">Tugas Sekolah, Praktik Kejuruan & Belajar</option>
+                        <option value="Tugas Sekolah & Materi Pelajaran">Tugas Sekolah &amp; Materi Pelajaran</option>
                         <option value="Video Pendek & Media Sosial (TikTok, Instagram Reels, Shorts)">Video Pendek & Media Sosial (TikTok, Instagram Reels, Shorts)</option>
                         <option value="Streaming Video & Film (YouTube, Anime, dll)">Streaming Video & Film (YouTube, Anime, dll)</option>
                         <option value="Bermain Gim Daring (Mobile Legends, Free Fire, Valorant, dll)">Bermain Gim Daring (Mobile Legends, Free Fire, Valorant, dll)</option>

@@ -82,6 +82,9 @@ new #[Layout('layouts.app')] class extends Component
         description="Mendukung pemantauan perkembangan secara mandiri, mencatat pengalaman harian, dan mengevaluasi pelaksanaan rencana aksi." 
     />
 
+    <!-- Panel Panduan Jurnal & Evaluasi Diri Terbaru (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="jurnal" judulSeksi="Informasi & Petunjuk Jurnal Evaluasi Diri" />
+
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
         <!-- Kolom Kiri: Form Catatan Jurnal Harian -->
         <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
