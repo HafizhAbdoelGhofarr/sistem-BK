@@ -13,16 +13,19 @@ new #[Layout('layouts.app')] class extends Component
     <x-digiself-header 
         active="tentang" 
         title="Tentang Produk & Kebijakan Privasi" 
-        description="Informasi tujuan pengembangan DIGISELF, batas sistem, batas otomatisasi, dan prinsip perlindungan data peserta didik SMA/SMK." 
+        description="Informasi tujuan pengembangan DIGISELF, batas sistem, batas otomatisasi, dan prinsip perlindungan data peserta didik SMA." 
     />
 
-    <!-- 1. Identitas & Profil Produk DIGISELF Sesuai Bab II Proposal SMA/SMK -->
+    <!-- Panel Pembaruan Kebijakan Sekolah & Privasi (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="tentang" judulSeksi="Pembaruan Kebijakan Sekolah & Privasi Peserta Didik" />
+
+    <!-- 1. Identitas & Profil Produk DIGISELF Sesuai Bab II Proposal SMA -->
     <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-6">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-gray-100 pb-5">
             <div>
                 <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Profil Produk Resmi</span>
                 <h3 class="text-xl sm:text-2xl font-extrabold text-gray-900 mt-0.5">DIGISELF (Digital Self-Development for Students)</h3>
-                <p class="text-xs text-gray-500 mt-1">Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Peserta Didik SMA/SMK Kelas X–XII</p>
+                <p class="text-xs text-gray-500 mt-1">Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Peserta Didik SMA Kelas X–XII</p>
             </div>
             <span class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-purple-100 text-purple-800 border border-purple-200">
                 Tahun Pengembangan 2026
@@ -36,7 +39,7 @@ new #[Layout('layouts.app')] class extends Component
             </div>
             <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                 <span class="font-bold text-purple-900 block uppercase tracking-wider text-[10px]">Sasaran Pengguna</span>
-                <p class="leading-relaxed"><strong>Utama:</strong> Peserta didik SMA/SMK kelas X, XI, dan XII.<br><strong>Pendukung:</strong> Guru BK / konselor sekolah dalam layanan dasar, bimbingan klasikal/kelompok, dan dukungan layanan responsif.</p>
+                <p class="leading-relaxed"><strong>Utama:</strong> Peserta didik SMA kelas X, XI, dan XII.<br><strong>Pendukung:</strong> Guru BK / konselor sekolah dalam layanan dasar, bimbingan klasikal/kelompok, dan dukungan layanan responsif.</p>
             </div>
             <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                 <span class="font-bold text-purple-900 block uppercase tracking-wider text-[10px]">Materi Utama & Model Pengembangan</span>
@@ -54,7 +57,7 @@ new #[Layout('layouts.app')] class extends Component
         <div>
             <span class="text-xs font-bold uppercase tracking-wider text-rose-700">Etika, Perlindungan Data & Batas Otomatisasi (Bab I.F.3 & Bab II.D)</span>
             <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">Batasan Produk & Hak Privasi Peserta Didik</h3>
-            <p class="text-xs text-gray-500 mt-1">Menjamin keselamatan peserta didik SMA/SMK dan menjaga batas kewenangan layanan Bimbingan dan Konseling.</p>
+            <p class="text-xs text-gray-500 mt-1">Menjamin keselamatan peserta didik SMA dan menjaga batas kewenangan layanan Bimbingan dan Konseling.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pt-2">
@@ -76,7 +79,7 @@ new #[Layout('layouts.app')] class extends Component
                     b. Batas Materi
                 </h4>
                 <p class="text-xs text-gray-600 leading-relaxed">
-                    Materi difokuskan pada literasi digital dan regulasi diri peserta didik SMA/SMK; produk tidak dirancang untuk membahas seluruh masalah psikologis, sosial, akademik, atau klinis.
+                    Materi difokuskan pada literasi digital dan regulasi diri peserta didik SMA; produk tidak dirancang untuk membahas seluruh masalah psikologis, sosial, akademik, atau klinis.
                 </p>
             </div>
 

@@ -27,7 +27,7 @@ new #[Layout('layouts.app')] class extends Component
     <x-digiself-header 
         active="beranda" 
         title="Beranda DIGISELF" 
-        description="Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Peserta Didik SMA/SMK Kelas X–XII" 
+        description="Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Peserta Didik SMA Kelas X–XII" 
     />
 
     <!-- Hero Banner Utama DIGISELF -->
@@ -38,7 +38,7 @@ new #[Layout('layouts.app')] class extends Component
         <div class="relative z-10 max-w-3xl">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-md text-xs font-semibold text-purple-200 mb-4 border border-white/10">
                 <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
-                <span>DIGISELF &bull; Khusus Peserta Didik SMA/SMK Kelas X–XII</span>
+                <span>DIGISELF &bull; Khusus Peserta Didik SMA Kelas X–XII</span>
             </div>
 
             <h2 class="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
@@ -46,7 +46,7 @@ new #[Layout('layouts.app')] class extends Component
             </h2>
             
             <p class="mt-3 text-xs sm:text-sm text-purple-100/90 leading-relaxed">
-                DIGISELF dirancang sebagai media pendukung layanan BK sekolah yang edukatif, preventif, dan reflektif untuk membantu peserta didik SMA/SMK menggunakan teknologi secara kritis, aman, etis, mencegah perundungan siber, serta mengelola waktu layar dan fokus belajar secara terarah.
+                DIGISELF dirancang sebagai media pendukung layanan BK sekolah yang edukatif, preventif, dan reflektif untuk membantu peserta didik SMA menggunakan teknologi secara kritis, aman, etis, mencegah perundungan siber, serta mengelola waktu layar dan fokus belajar secara terarah.
             </p>
 
             <div class="mt-6 flex flex-wrap items-center gap-3">
@@ -65,6 +65,9 @@ new #[Layout('layouts.app')] class extends Component
             </div>
         </div>
     </div>
+
+    <!-- Panel Informasi & Pembaruan Kurikulum (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="beranda" judulSeksi="Informasi Program DIGISELF Tahun Ajaran Berjalan" />
 
     <!-- Ringkasan Progres Regulasi Diri Siswa -->
     <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
@@ -105,11 +108,11 @@ new #[Layout('layouts.app')] class extends Component
         </div>
     </div>
 
-    <!-- Relevansi DIGISELF untuk Kelas X, XI, dan XII SMA/SMK (Bab I & II Proposal) -->
+    <!-- Relevansi DIGISELF untuk Kelas X, XI, dan XII SMA (Bab I & II Proposal) -->
     <div class="bg-white/95 backdrop-blur-md border border-purple-100/90 rounded-3xl p-6 sm:p-7 shadow-sm space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-gray-100 pb-3">
             <div>
-                <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Sasaran Jenjang SMA/SMK</span>
+                <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Sasaran Jenjang SMA</span>
                 <h3 class="text-lg font-extrabold text-gray-900">Manfaat DIGISELF Sesuai Tingkat Kelas Anda</h3>
             </div>
             <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold bg-purple-50 text-purple-700 border border-purple-100">
@@ -122,14 +125,14 @@ new #[Layout('layouts.app')] class extends Component
                 <span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-purple-700 text-white text-[11px] font-bold">Kelas X</span>
                 <h4 class="font-bold text-sm text-gray-900 pt-1">Adaptasi & Kebiasaan Belajar</h4>
                 <p class="text-xs text-gray-600 leading-relaxed">
-                    Menyesuaikan diri dengan lingkungan dan tuntutan belajar SMA/SMK, membangun kebiasaan menggunakan gawai secara sehat, serta beretika di grup kelas baru.
+                    Menyesuaikan diri dengan lingkungan dan tuntutan belajar SMA, membangun kebiasaan menggunakan gawai secara sehat, serta beretika di grup kelas baru.
                 </p>
             </div>
             <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                 <span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-purple-700 text-white text-[11px] font-bold">Kelas XI</span>
-                <h4 class="font-bold text-sm text-gray-900 pt-1">Seimbangkan Tugas, Organisasi & Praktik</h4>
+                <h4 class="font-bold text-sm text-gray-900 pt-1">Seimbangkan Tugas &amp; Organisasi</h4>
                 <p class="text-xs text-gray-600 leading-relaxed">
-                    Mengelola peningkatan beban akademik, kegiatan ekstrakurikuler/organisasi, praktik kejuruan (SMK), dan aktivitas sosial agar tidak terganggu distraksi gawai.
+                    Mengelola peningkatan beban akademik, kegiatan ekstrakurikuler/organisasi, pengembangan minat, dan aktivitas sosial agar tidak terganggu distraksi gawai.
                 </p>
             </div>
             <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">

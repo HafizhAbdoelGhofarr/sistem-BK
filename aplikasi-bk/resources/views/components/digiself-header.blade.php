@@ -11,11 +11,17 @@
                 <span>&rsaquo;</span>
                 <span class="text-purple-700 font-semibold">{{ $title }}</span>
             </div>
-            <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight flex items-center gap-2.5">
+            <h1 class="text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight flex flex-wrap items-center gap-2.5">
                 <span>{{ $title }}</span>
-                <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-purple-100 text-purple-700 border border-purple-200">
-                    DIGISELF Modul
-                </span>
+                @if(auth()->check() && auth()->user()->hasAnyRole(['admin', 'guru_bk']))
+                    <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-purple-700 text-white shadow-xs">
+                        Mode Kelola: Admin &amp; Guru BK
+                    </span>
+                @else
+                    <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-purple-100 text-purple-700 border border-purple-200">
+                        DIGISELF Modul
+                    </span>
+                @endif
             </h1>
             @if($description)
                 <p class="text-xs text-gray-500 mt-1">{{ $description }}</p>

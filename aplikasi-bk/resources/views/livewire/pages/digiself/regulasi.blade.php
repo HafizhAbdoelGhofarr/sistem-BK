@@ -16,6 +16,9 @@ new #[Layout('layouts.app')] class extends Component
         description="Pelajari 5 dimensi strategi pengelolaan perilaku digital, pengendalian distraksi, dan simulasi manajemen fokus." 
     />
 
+    <!-- Panel Panduan Regulasi Diri Terbaru (Dapat Diedit Admin & Guru BK) -->
+    <livewire:digiself.konten-panel modul="regulasi" judulSeksi="Panduan & Strategi Regulasi Diri Terkini" />
+
     <!-- Tab Navigasi Regulasi Diri -->
     <div class="flex overflow-x-auto pb-1 gap-2 border-b border-purple-100">
         <button wire:click="$set('selectedTab', 'dimensi')" 
@@ -41,13 +44,13 @@ new #[Layout('layouts.app')] class extends Component
         </button>
     </div>
 
-    <!-- 1. Konten 5 Dimensi Regulasi Diri Sesuai Bab II Proposal SMA/SMK -->
+    <!-- 1. Konten 5 Dimensi Regulasi Diri Sesuai Bab II Proposal SMA -->
     @if ($selectedTab === 'dimensi')
         <div class="space-y-6">
             <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm">
                 <div class="max-w-2xl">
                     <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Landasan Konseptual Bab II Proposal</span>
-                    <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">5 Dimensi Regulasi Diri Peserta Didik SMA/SMK</h3>
+                    <h3 class="text-xl font-extrabold text-gray-900 mt-0.5">5 Dimensi Regulasi Diri Peserta Didik SMA</h3>
                     <p class="text-xs text-gray-500 mt-1 leading-relaxed">
                         Dalam konteks digital, regulasi diri berarti menggunakan perangkat berdasarkan tujuan dan kebutuhan—bukan semata-mata mengikuti notifikasi atau dorongan sesaat.
                     </p>
@@ -117,24 +120,24 @@ new #[Layout('layouts.app')] class extends Component
                 </div>
             </div>
 
-            <!-- Relevansi Regulasi Diri pada Kelas X, XI, dan XII SMA/SMK (Bab II.A.2.c) -->
+            <!-- Relevansi Regulasi Diri pada Kelas X, XI, dan XII SMA (Bab II.A.2.c) -->
             <div class="bg-white/95 backdrop-blur-md border border-purple-100 rounded-3xl p-6 sm:p-8 shadow-sm space-y-4">
                 <div>
                     <span class="text-xs font-bold uppercase tracking-wider text-purple-700">Relevansi Berdasarkan Tingkat Kelas</span>
-                    <h4 class="text-lg font-extrabold text-gray-900 mt-0.5">Penerapan Regulasi Diri di Kelas X–XII SMA/SMK</h4>
+                    <h4 class="text-lg font-extrabold text-gray-900 mt-0.5">Penerapan Regulasi Diri di Kelas X–XII SMA</h4>
                     <p class="text-xs text-gray-500 mt-0.5">Target dan latihan bersifat fleksibel agar sesuai dengan kebutuhan masing-masing peserta didik.</p>
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
                     <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                         <span class="text-xs font-extrabold text-purple-800">Kelas X</span>
                         <p class="text-xs text-gray-600 leading-relaxed">
-                            Membangun kebiasaan belajar rutin, mengatur waktu tidur, dan menyesuaikan diri dengan tuntutan pembelajaran jenjang SMA/SMK.
+                            Membangun kebiasaan belajar rutin, mengatur waktu tidur, dan menyesuaikan diri dengan tuntutan pembelajaran jenjang SMA.
                         </p>
                     </div>
                     <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
                         <span class="text-xs font-extrabold text-purple-800">Kelas XI</span>
                         <p class="text-xs text-gray-600 leading-relaxed">
-                            Menyeimbangkan tugas mata pelajaran, kegiatan organisasi/OSIS, praktik kejuruan (SMK), serta interaksi sosial tanpa kewalahan.
+                            Menyeimbangkan tugas mata pelajaran, kegiatan organisasi/OSIS, ekstrakurikuler, serta interaksi sosial tanpa kewalahan.
                         </p>
                     </div>
                     <div class="p-4 rounded-2xl bg-purple-50/50 border border-purple-100 space-y-1.5">
