@@ -4,7 +4,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
 
-        <title>DIGISELF - Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Mahasiswa</title>
+        <title>DIGISELF - Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Peserta Didik SMA Kelas X-XII</title>
 
         <!-- Fonts -->
         <link rel="preconnect" href="https://fonts.bunny.net">
@@ -77,7 +77,7 @@
                 <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold text-gray-900 tracking-tight max-w-4xl leading-tight">
                     Penguatan Literasi Digital, <br class="hidden sm:inline" />
                     <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-700 via-purple-600 to-indigo-600">
-                        Regulasi Diri Mahasiswa & Siswa
+                        Regulasi Diri Siswa SMA
                     </span>
                 </h1>
 
@@ -316,7 +316,7 @@
                         <div class="md:col-span-2 space-y-3">
                             <x-application-logo />
                             <p class="text-xs text-gray-500 leading-relaxed max-w-md">
-                                DIGISELF: Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Mahasiswa / Siswa. Dikembangkan di Program Studi Bimbingan dan Konseling Pendidikan Islam, Fakultas Tarbiyah dan Keguruan, UIN Raden Intan Lampung.
+                                DIGISELF: Media Digital Bimbingan dan Konseling untuk Penguatan Literasi Digital dan Regulasi Peserta Didik SMA Kelas X–XII. Dikembangkan di Program Studi Bimbingan dan Konseling Pendidikan Islam, Fakultas Tarbiyah dan Keguruan, UIN Raden Intan Lampung.
                             </p>
                         </div>
 

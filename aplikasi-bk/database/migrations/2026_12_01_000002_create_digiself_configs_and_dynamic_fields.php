@@ -1,0 +1,38 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::table('digiself_refleksi', function (Blueprint $table) {
+            $table->longText('jawaban_json')->nullable()->after('catatan_refleksi');
+        });
+
+        Schema::table('digiself_rencana_aksi', function (Blueprint $table) {
+            $table->longText('jawaban_json')->nullable()->after('status');
+        });
+
+        Schema::table('digiself_jurnal_evaluasi', function (Blueprint $table) {
+            $table->longText('jawaban_json')->nullable()->after('langkah_perbaikan');
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::table('digiself_jurnal_evaluasi', function (Blueprint $table) {
+            $table->dropColumn('jawaban_json');
+        });
+
+        Schema::table('digiself_rencana_aksi', function (Blueprint $table) {
+            $table->dropColumn('jawaban_json');
+        });
+
+        Schema::table('digiself_refleksi', function (Blueprint $table) {
+            $table->dropColumn('jawaban_json');
+        });
+    }
+};
